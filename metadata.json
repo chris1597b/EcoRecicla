@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma de Reciclaje con Puntos QR",
+  "description": "MVP funcional de una plataforma de reciclaje con sistema de acumulación de puntos escaneando códigos QR.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
